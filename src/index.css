@@ -1,0 +1,46 @@
+@import 'bootstrap';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+header {
+    background-color: blueviolet;
+}
+
+footer {
+    background-color: blueviolet;
+    color: black;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: x-large;
+}
+
+.btn {
+    background-color: orange;
+    margin: 10px;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.cardimg {
+    width: auto;
+    object-fit: cover;
+}
+
+.navlink:hover{
+    color: white;
+}
